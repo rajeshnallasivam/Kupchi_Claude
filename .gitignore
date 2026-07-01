@@ -1,0 +1,6 @@
+node_modules/
+.env
+
+# Real visitor emails should never be committed to a public GitHub repo.
+# The server creates this file automatically on first run/signup.
+data/subscribers.json
